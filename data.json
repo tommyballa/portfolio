@@ -1,14 +1,17 @@
 {
   "about": {
     "name": "Tommaso",
-    "title": "Computer Engineering Student",
-    "subtitle": "Bridging Biomedical Engineering and Intelligent Systems.",
-    "bio": "I hold a B.Sc. in Biomedical Engineering and am currently pursuing an M.Sc. in Computer Engineering at the Università di Padova. I am passionate about applying intelligent systems, robotics, and computer vision to solve complex real-world problems.",
+    "title": "Junior AI Engineer",
+    "subtitle": "Computer Vision, Machine Learning & Deep Learning.",
+    "bio": "Junior AI Engineer at CogniteX, with an M.Sc. in Computer Engineering (AI and Robotics) from the Università di Padova and a B.Sc. in Biomedical Engineering. I work on machine learning, deep learning, computer vision and NLP to solve complex real-world problems.",
     "education": {
-      "degree": "M.Sc. Computer Engineering",
+      "degree": "M.Sc. Computer Engineering (AI and Robotics)",
       "university": "Università di Padova",
-      "year": "Present",
-      "description": "Background: B.Sc. in Biomedical Engineering (Università di Padova)."
+      "year": "2024–2026",
+      "grade": "110/110",
+      "thesis": "Deep Learning for Apicultural Health Assessment: Honeybee Segmentation and Visual Anomaly Detection",
+      "thesis_url": "https://github.com/tommyballa/Unsupervised_Learning_Honeybees",
+      "description": "Background: B.Sc. in Biomedical Engineering (Università di Padova, 2021–2024, 101/110)."
     },
     "location": {
       "city": "Padova, Italy",
@@ -24,12 +27,21 @@
   },
   "projects": [
     {
-      "id": 0,
+      "id": 4,
       "title": "Deep Learning for Apicultural Health Assessment",
       "category": "M.Sc. Thesis",
-      "tech": ["Python", "PyTorch", "Segmentation", "Anomaly Detection"],
-      "desc": "My master's thesis: segmenting honeybees in images and detecting visual anomalies with deep learning, to help beekeepers assess the health of a colony.",
+      "tech": ["PyTorch", "YOLO", "SAM", "OpenCV", "Anomaly Detection"],
+      "desc": "My master's thesis: a computer vision pipeline for beehive health monitoring. Detection and instance segmentation models (YOLO and SAM) isolate individual bees within complex frames, then unsupervised visual anomaly detection spots anomalies and parasites such as Varroa destructor, at both local and global level.",
       "github": "https://github.com/tommyballa/Unsupervised_Learning_Honeybees",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Deep Visual Attention Prediction",
+      "category": "Deep Learning",
+      "tech": ["Python", "PyTorch", "Swin Transformer", "Google Colab"],
+      "desc": "A deep learning architecture for saliency prediction based on Swin-Transformer, optimized to extract complex spatial features and predict where humans look in an image.",
+      "github": "https://github.com/tommyballa/Visual-Saliency-Prediction",
       "featured": true
     },
     {
@@ -38,18 +50,7 @@
       "category": "Computer Vision",
       "tech": ["Python", "OpenCV", "Deep Learning", "Jupyter"],
       "desc": "A computer vision pipeline designed for real-time face detection and robust emotion recognition, classifying different facial expressions.",
-      "gradient": ["#8b5cf6", "#3b82f6"],
       "github": "https://github.com/tommyballa/FaceAndEmotionRecognition",
-      "featured": true
-    },
-    {
-      "id": 2,
-      "title": "Visual Saliency Prediction",
-      "category": "Deep Learning",
-      "tech": ["Python", "PyTorch", "Computer Vision"],
-      "desc": "Predicting human visual attention and generating saliency maps from images using deep neural networks.",
-      "gradient": ["#10b981", "#059669"],
-      "github": "https://github.com/tommyballa/Visual-Saliency-Prediction",
       "featured": true
     },
     {
@@ -58,7 +59,6 @@
       "category": "Robotics",
       "tech": ["Python", "ROS", "Robotics"],
       "desc": "Development of intelligent robotic behaviors and control algorithms for autonomous navigation and task execution.",
-      "gradient": ["#f59e0b", "#d97706"],
       "github": "https://github.com/tommyballa/group_16_assignment_1",
       "featured": true
     }
@@ -74,6 +74,7 @@
     "frameworks": [
       {"name": "PyTorch", "level": 88},
       {"name": "OpenCV", "level": 82},
+      {"name": "YOLO / SAM", "level": 80},
       {"name": "ROS2", "level": 72},
       {"name": "Scikit-learn", "level": 78},
       {"name": "NumPy / Pandas", "level": 85}
@@ -85,9 +86,5 @@
       {"name": "VS Code", "level": 90}
     ]
   },
-  "techMarquee": [
-    "Python", "PyTorch", "C++", "OpenCV", "ROS2",
-    "Vision Transformers", "MATLAB", "C#", "Scikit-learn",
-    "NumPy", "Linux", "Git", "KUKA", "Computer Vision", "Deep Learning"
-  ]
+  "techMarquee": ["Python", "PyTorch", "C++", "OpenCV", "Anomaly Detection", "SAM", "YOLO", "ROS2", "Swin Transformer", "MATLAB", "C#", "Scikit-learn", "NumPy", "Linux", "Git", "KUKA", "Computer Vision", "Deep Learning"]
 }
