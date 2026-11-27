@@ -24,6 +24,15 @@
   },
   "projects": [
     {
+      "id": 0,
+      "title": "Deep Learning for Apicultural Health Assessment",
+      "category": "M.Sc. Thesis",
+      "tech": ["Python", "PyTorch", "Segmentation", "Anomaly Detection"],
+      "desc": "My master's thesis: segmenting honeybees in images and detecting visual anomalies with deep learning, to help beekeepers assess the health of a colony.",
+      "github": "https://github.com/tommyballa/Unsupervised_Learning_Honeybees",
+      "featured": true
+    },
+    {
       "id": 1,
       "title": "Face and Emotion Recognition",
       "category": "Computer Vision",
